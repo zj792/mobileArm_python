@@ -1,0 +1,40 @@
+# ── ROS 2 / Colcon Build ───────────────────────────────────────────────
+build/
+install/
+log/
+
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# ── IDE / Editor ────────────────────────────────────────────────────────
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Environment ─────────────────────────────────────────────────────────
+.env
+.venv/
+venv/
+
+# ── Model / Data Files (large binary) ───────────────────────────────────
+*.pth
+*.onnx
+*.engine
+*.trt
+*.weights
+models/*.pt
+models/*.pth
+checkpoints/
+
+# ── ROS 2 bag / log files ──────────────────────────────────────────────
+*.db3
+*.mcap
+ros2_ws/

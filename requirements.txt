@@ -1,0 +1,27 @@
+# ROS2移动臂抓取系统依赖包
+
+# ROS2核心包
+rclpy>=2.0.0
+sensor_msgs>=4.0.0
+geometry_msgs>=4.0.0
+std_msgs>=4.0.0
+visualization_msgs>=4.0.0
+moveit_msgs>=2.0.0
+std_srvs>=4.0.0
+cv_bridge>=3.0.0
+
+# 计算机视觉和深度学习
+opencv-python>=4.5.0
+numpy>=1.21.0
+ultralytics>=8.0.0
+torch>=1.12.0
+torchvision>=0.13.0
+scipy>=1.7.0
+pyyaml>=6.0
+
+# 机器人控制
+urx>=0.12.0
+moveit_commander>=2.0.0
+
+# 可选: 如果需要PyTorch3D支持
+# pytorch3d>=0.7.0
