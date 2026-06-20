@@ -57,7 +57,7 @@ class FoundationPoseNode(Node):
         # 加载FoundationPose模型
         try:
             # 这里假设使用PyTorch模型
-            self.model = torch.load(self.model_path)
+            self.model = torch.load(self.model_path, weights_only=True)
             self.model.eval()
             self.get_logger().info(f"Loaded FoundationPose model: {self.model_path}")
         except Exception as e:

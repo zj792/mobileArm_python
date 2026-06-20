@@ -54,7 +54,7 @@ class GraspNetNode(Node):
         # 加载GraspNet模型
         try:
             # 这里假设使用PyTorch模型
-            self.model = torch.load(self.model_path)
+            self.model = torch.load(self.model_path, weights_only=True)
             self.model.eval()
             self.get_logger().info(f"Loaded GraspNet model: {self.model_path}")
         except Exception as e:
